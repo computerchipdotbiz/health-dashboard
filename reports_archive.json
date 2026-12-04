@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-04",
+    "filename": "report_2026-12-04.html",
+    "url": "reports/report_2026-12-04.html",
+    "weight": 241.0,
+    "weekly_change": 18.8,
+    "steps_avg": 4765,
+    "hr_avg": 82.3,
+    "rhr_min": 57,
+    "spo2_avg": 97.9
+  },
+  {
     "date": "2026-11-27",
     "filename": "report_2026-11-27.html",
     "url": "reports/report_2026-11-27.html",

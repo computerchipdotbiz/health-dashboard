@@ -1,16 +1,16 @@
 {
   "weekly_stats": {
-    "period_end": "2026-11-27",
-    "period_start": "2026-11-20",
-    "weight_current": 242.9,
-    "weight_weekly_change": 25.0,
-    "steps_avg_daily": 475,
-    "hr_avg": 82.5,
-    "rhr_min": 52,
-    "hr_peak_max": 129,
+    "period_end": "2026-12-04",
+    "period_start": "2026-11-27",
+    "weight_current": 241.0,
+    "weight_weekly_change": 18.8,
+    "steps_avg_daily": 4048,
+    "hr_avg": 82.3,
+    "rhr_min": 57,
+    "hr_peak_max": 144,
     "spo2_avg": 97.9,
     "spo2_min": 96.0,
-    "calories_avg_daily": 1938
+    "calories_avg_daily": 5523
   },
   "anomalies": [
     {
@@ -20,16 +20,10 @@
       "desc": "SpO2 remained consistently in the optimal 96\u2013100% range with no hypoxic events."
     },
     {
-      "type": "success",
-      "metric": "Resting Heart Rate (RHR)",
-      "title": "Strong Recovery Low: 52 BPM",
-      "desc": "Overnight resting heart rate hit an athletic recovery low of 52 BPM, reflecting strong parasympathetic tone."
-    },
-    {
       "type": "info",
       "metric": "Active Cardio Zone",
-      "title": "Peak Active Heart Rate: 129 BPM",
-      "desc": "Cardio session reached peak intensity of 129 BPM during high-cadence walking."
+      "title": "Peak Active Heart Rate: 144 BPM",
+      "desc": "Cardio session reached peak intensity of 144 BPM during high-cadence walking."
     }
   ]
 }
